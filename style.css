@@ -1,0 +1,135 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-weight: 100;
+    font-style: italic;
+    font-size: 13px;
+    line-height: 1.6;
+    padding: 0.5rem;
+}
+
+header {
+    text-align: center;
+    padding: 1rem;
+    justify-items: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+nav li {
+    text-decoration: none;
+    color:#333;   
+    font-weight: bold;
+}
+nav li a{
+    color: #333;
+    text-decoration: none;
+}
+
+.main {
+    border: solid;
+    border-color: #aaa8a8;
+    padding: 0.4rem;
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+}
+
+.about-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.about-content img {
+    max-width: 50%;
+    max-height: 50%;
+}
+
+.food ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    justify-items: left;
+}
+
+.food ul li{
+    padding: 0.3rem;
+    position: relative;
+    text-align: center;
+}
+
+.food ul li .food-text {
+    padding: 0.3rem;
+    position: absolute;
+    top: 35%;
+    left: 28%;
+    color: black;
+    font-size: large;
+    font-weight: bold;
+}
+
+.food {
+    text-align: center;
+    padding: 2rem;
+}
+
+.food h2{
+    visibility: hidden;
+}
+.food ul li img {
+    opacity: 40%;
+    width: 200px;
+    height: 200px;
+    border-radius: 80%;
+    text-align: center;
+}
+
+footer {
+    background: #aaa8a8;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+footer .social {
+    display: flex;
+    flex-direction: column;
+}
+
+footer .social img {
+    width: 50px;
+    height: 50px;
+    margin-left: 170px;
+    margin-right: 20px;
+    float:right;
+    padding: 0.2rem;
+}
+
+@media (max-width: 750px) {
+    .food h2 {
+        visibility: visible;
+    }
+
+    .food ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    footer {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        flex-wrap: nowrap;
+    }
+}
